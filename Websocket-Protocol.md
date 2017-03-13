@@ -33,3 +33,27 @@ Shutdown RustPager.
 Restarts the connection and the scheduler.
 
 # Responses
+
+## Status
+
+### Fields
+| Name         | Type           | Description                                    |
+| ------------ |----------------|------------------------------------------------|
+| connected    | boolean        | `true` if RustPager is connected to the master |
+| transmitting | boolean        | `true` if RustPager is currently transmitting  |
+| timeslots    | [boolean]      | The time slot configuration                    |
+
+### Example
+
+```json
+{
+  "Status": {
+    "connected": true,
+    "transmitting": false,
+    "timeslots": {
+      "slots": [false, false, true, true, false, false, true, false,
+                false, false, false, false, true, true, false, true]
+    }
+  }
+}
+```
