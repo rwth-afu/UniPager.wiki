@@ -50,10 +50,8 @@ Restarts the connection and the scheduler.
   "Status": {
     "connected": true,
     "transmitting": false,
-    "timeslots": {
-      "slots": [false, false, true, true, false, false, true, false,
-                false, false, false, false, true, true, false, true]
-    }
+    "timeslots": [false, false, true, true, false, false, true, false,
+                  false, false, false, false, true, true, false, true]
   }
 }
 ```
