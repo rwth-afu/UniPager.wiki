@@ -18,7 +18,7 @@ Get the current configuration.
 
 ### `"GetVersion"`
 
-Get the version of RustPager.
+Get the version of UniPager.
 
 ### `"GetStatus"`
 
@@ -26,7 +26,7 @@ Get the current status.
 
 ### `"Shutdown"`
 
-Shutdown RustPager.
+Shutdown UniPager.
 
 ### `"Restart"`
   
@@ -39,8 +39,8 @@ Restarts the connection and the scheduler.
 ### Fields
 | Name         | Type           | Description                                    |
 | ------------ |----------------|------------------------------------------------|
-| connected    | boolean        | `true` if RustPager is connected to the master |
-| transmitting | boolean        | `true` if RustPager is currently transmitting  |
+| connected    | boolean        | `true` if UniPager is connected to the master |
+| transmitting | boolean        | `true` if UniPager is currently transmitting  |
 | timeslots    | [boolean]      | The time slot configuration                    |
 
 ### Example
