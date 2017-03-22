@@ -1,1 +1,1 @@
-Welcome to the RustPager wiki!
+Welcome to the UniPager wiki!
