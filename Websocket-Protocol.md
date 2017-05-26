@@ -53,7 +53,9 @@ Restarts the connection and the scheduler.
     "connected": true,
     "transmitting": false,
     "timeslots": [false, false, true, true, false, false, true, false,
-                  false, false, false, false, true, true, false, true]
+                  false, false, false, false, true, true, false, true],
+    "timeslot": 14,
+    "queue": 42
   }
 }
 ```
