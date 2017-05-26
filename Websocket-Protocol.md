@@ -43,7 +43,7 @@ Restarts the connection and the scheduler.
 | transmitting | boolean        | `true` if UniPager is currently transmitting   |
 | timeslots    | [boolean]      | The time slot configuration                    |
 | timeslot     | number         | The current time slot                          |
-| queue        | number         | The number of elements in the queue            |  
+| queue        | number         | The number of messages in the queue            |  
 
 ### Example
 
