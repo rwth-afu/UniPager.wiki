@@ -39,9 +39,11 @@ Restarts the connection and the scheduler.
 ### Fields
 | Name         | Type           | Description                                    |
 | ------------ |----------------|------------------------------------------------|
-| connected    | boolean        | `true` if UniPager is connected to the master |
-| transmitting | boolean        | `true` if UniPager is currently transmitting  |
+| connected    | boolean        | `true` if UniPager is connected to the master  |
+| transmitting | boolean        | `true` if UniPager is currently transmitting   |
 | timeslots    | [boolean]      | The time slot configuration                    |
+| timeslot     | number         | The current time slot                          |
+| queue        | number         | The number of elements in the queue            |  
 
 ### Example
 
