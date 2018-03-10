@@ -80,3 +80,13 @@ If there is status change, UniPager sends a status update which contains only th
   "StatusUpdate": ["timeslot", 11]
 }
 ```
+
+## Log
+
+A *Log* response contains the log level and the log message.
+
+### Example
+
+```json
+{"Log":[3,"Connection established."]}
+```
