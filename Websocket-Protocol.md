@@ -41,9 +41,13 @@ Restarts the connection and the scheduler.
 | ------------ |----------------|------------------------------------------------|
 | connected    | boolean        | `true` if UniPager is connected to the master  |
 | transmitting | boolean        | `true` if UniPager is currently transmitting   |
-| timeslots    | [boolean]      | The time slot configuration                    |
+| timeslots    | [boolean]      | The time slot configuration                     |
 | timeslot     | number         | The current time slot                          |
 | queue        | number         | The number of messages in the queue            |  
+| master       | string         | The master server UniPager is currently using  |  
+| version      | string         | UniPager version                               |  
+| calls_tx     | number         | Total number of calls transmitted              | 
+| calls_rx     | number         | Total number of calls received                 | 
 
 ### Example
 
@@ -55,7 +59,24 @@ Restarts the connection and the scheduler.
     "timeslots": [false, false, true, true, false, false, true, false,
                   false, false, false, false, true, true, false, true],
     "timeslot": 14,
-    "queue": 42
+    "queue": 42,
+    "master": "dapnet.afu.rwth-aachen.de",
+    "version": "1.0.0",
+    "calls_tx": 113252,
+    "calls_rx": 113252
   }
+}
+```
+
+## Status Update
+
+A *Status Update* contains a list of fields that are a subset of the *Status* response.
+If there is status change, UniPager sends a status update which contains only the changed fields.
+
+### Example
+
+```json
+{
+  "StatusUpdate": ["timeslot", 11]
 }
 ```
